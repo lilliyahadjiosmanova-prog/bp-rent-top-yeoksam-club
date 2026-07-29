@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://top-yeoksam-club.xyz/sitemap.xml
+Sitemap: https://top-yeoksam-club.xyz/sitemap-index.xml
